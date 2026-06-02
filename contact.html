@@ -1,0 +1,199 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Lions Club Antananarivo MIRANANDRO</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Open+Sans:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha384-t1nt8BQoYMLFN5p42tRAtuAAFQaCQODekUVeKKZrEnEyp4H2R0RHFz0KWpmj7i8g"
+        crossorigin="anonymous" />
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <div class="container nav__inner">
+    <a href="index.html" class="nav__logo">
+      <img src="img/lions-logo.png" alt="Lions Club" class="nav__logo-img" onerror="this.style.display='none'" />
+      <div class="nav__logo-text">Lions Club<span>Antananarivo MIRANANDRO</span></div>
+    </a>
+    <ul class="nav__menu">
+      <li><a href="index.html"   class="nav__link" data-i18n="nav.home"></a></li>
+      <li><a href="about.html"   class="nav__link" data-i18n="nav.about"></a></li>
+      <li><a href="actions.html" class="nav__link" data-i18n="nav.actions"></a></li>
+      <li><a href="news.html"    class="nav__link" data-i18n="nav.news"></a></li>
+      <li><a href="join.html"    class="nav__link" data-i18n="nav.join"></a></li>
+      <li><a href="contact.html" class="nav__link" data-i18n="nav.contact"></a></li>
+    </ul>
+    <div class="nav__actions">
+      <div class="lang-toggle">
+        <button class="lang-btn active" data-lang="fr">FR</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+      </div>
+      <a href="join.html" class="btn btn--primary" data-i18n="nav.join_btn"></a>
+    </div>
+    <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<section class="page-hero">
+  <div class="container">
+    <span class="tag" style="color:var(--gold-light)" data-i18n="nav.contact"></span>
+    <h1 data-i18n="page.contact.h1"></h1>
+    <p data-i18n="page.contact.sub"></p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="contact-grid">
+
+      <!-- INFO -->
+      <div class="reveal-left">
+        <div class="contact-info__item">
+          <div class="contact-info__icon"><i data-lucide="map-pin"></i></div>
+          <div>
+            <div class="contact-info__label">Adresse</div>
+            <p class="contact-info__value"><span data-cms="address">Antananarivo, Madagascar</span><br>District 410</p>
+          </div>
+        </div>
+        <div class="contact-info__item">
+          <div class="contact-info__icon"><i data-lucide="mail"></i></div>
+          <div>
+            <div class="contact-info__label">Email</div>
+            <p class="contact-info__value" data-cms="email">contact@lionsclub-miranandro.mg</p>
+          </div>
+        </div>
+        <div class="contact-info__item">
+          <div class="contact-info__icon"><i data-lucide="phone"></i></div>
+          <div>
+            <div class="contact-info__label">Téléphone</div>
+            <p class="contact-info__value" data-cms="phone">+261 20 XX XXX XX</p>
+          </div>
+        </div>
+        <div class="contact-info__item">
+          <div class="contact-info__icon"><i data-lucide="clock"></i></div>
+          <div>
+            <div class="contact-info__label">Réunions</div>
+            <p class="contact-info__value" data-cms="meeting">Chaque dernier samedi du mois</p>
+          </div>
+        </div>
+
+        <div class="social-links-block" style="margin-top:1rem">
+          <div class="social-links-block__title" data-i18n="footer.follow"></div>
+          <div class="social-links-list">
+            <a href="#" class="social-link-btn" data-cms-social="facebook"><i class="fa-brands fa-facebook-f"></i> Facebook</a>
+            <a href="#" class="social-link-btn" data-cms-social="instagram"><i class="fa-brands fa-instagram"></i> Instagram</a>
+            <a href="#" class="social-link-btn" data-cms-social="linkedin"><i class="fa-brands fa-linkedin-in"></i> LinkedIn</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- FORM -->
+      <div class="contact-form reveal-right">
+        <h3 style="color:var(--navy);margin-bottom:1.5rem" data-i18n="page.contact.form.title"></h3>
+        <form id="contact-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label data-i18n="page.contact.form.name"></label>
+              <input type="text" placeholder="Jean Rakoto" required />
+            </div>
+            <div class="form-group">
+              <label data-i18n="page.contact.form.email"></label>
+              <input type="email" placeholder="jean@exemple.mg" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label data-i18n="page.contact.form.subject"></label>
+            <select>
+              <option value="general" data-i18n="page.contact.form.subj.general"></option>
+              <option value="join"    data-i18n="page.contact.form.subj.join"></option>
+              <option value="partner" data-i18n="page.contact.form.subj.partner"></option>
+              <option value="media"   data-i18n="page.contact.form.subj.media"></option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label data-i18n="page.contact.form.message"></label>
+            <textarea rows="5" placeholder="Votre message..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary" style="width:100%;justify-content:center;padding:1rem" data-i18n="page.contact.form.send"></button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- MAP PLACEHOLDER -->
+<section style="height:360px;background:var(--navy-dark);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:1rem;color:rgba(255,255,255,0.6)">
+  <div class="map-pin-icon"><i data-lucide="map-pin"></i></div>
+  <div style="font-family:var(--font-heading);font-size:1rem;font-weight:600;color:var(--gold)">Lions Club Antananarivo MIRANANDRO</div>
+  <div style="font-size:0.88rem">Antananarivo, Madagascar</div>
+  <a href="https://maps.google.com/?q=Antananarivo,Madagascar" target="_blank" rel="noopener noreferrer" class="btn btn--outline" style="margin-top:0.5rem">
+    Voir sur Google Maps
+  </a>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div>
+        <div class="footer__logo">
+          <img src="img/lions-logo.png" alt="Lions" class="footer__logo-img" onerror="this.style.display='none'" />
+          <div class="footer__logo-text">Lions Club<span>Antananarivo MIRANANDRO</span></div>
+        </div>
+        <p class="footer__desc" data-i18n="footer.desc"></p>
+        <div class="footer__social">
+          <a href="#" class="social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="social-link" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      <div>
+        <div class="footer__title" data-i18n="footer.nav"></div>
+        <ul class="footer__links">
+          <li><a href="index.html"   class="footer__link" data-i18n="nav.home"></a></li>
+          <li><a href="about.html"   class="footer__link" data-i18n="nav.about"></a></li>
+          <li><a href="actions.html" class="footer__link" data-i18n="nav.actions"></a></li>
+          <li><a href="news.html"    class="footer__link" data-i18n="nav.news"></a></li>
+          <li><a href="join.html"    class="footer__link" data-i18n="nav.join"></a></li>
+          <li><a href="contact.html" class="footer__link" data-i18n="nav.contact"></a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer__title" data-i18n="footer.follow"></div>
+        <ul class="footer__links">
+          <li><a href="#" class="footer__link">Facebook</a></li>
+          <li><a href="#" class="footer__link">Instagram</a></li>
+          <li><a href="#" class="footer__link">LinkedIn</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer__title" data-i18n="footer.contact"></div>
+        <div class="footer__contact-item"><span class="footer__contact-icon"><i data-lucide="map-pin"></i></span><span data-i18n="footer.address"></span></div>
+        <div class="footer__contact-item"><span class="footer__contact-icon"><i data-lucide="mail"></i></span><span>contact@lionsclub-miranandro.mg</span></div>
+        <div class="footer__contact-item"><span class="footer__contact-icon"><i data-lucide="phone"></i></span><span>+261 20 XX XXX XX</span></div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© <span id="year"></span> Lions Club Antananarivo MIRANANDRO. <span data-i18n="footer.rights"></span></span>
+      <span class="footer__motto" data-i18n="footer.motto"></span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/content.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/main.js"></script>
+<script src="https://unpkg.com/lucide@0.441.0/dist/umd/lucide.min.js"
+        integrity="sha384-+BmuXGyhRt0m3keXGimGlGjRHSt5U+wqLV71/sdbtxPN7ep6z3rHVT6Wp7q3K240"
+        crossorigin="anonymous"><\/script>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  lucide.createIcons();
+</script>
+</body>
+</html>

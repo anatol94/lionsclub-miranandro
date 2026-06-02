@@ -1,0 +1,263 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Qui sommes-nous — Lions Club Antananarivo MIRANANDRO</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Open+Sans:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha384-t1nt8BQoYMLFN5p42tRAtuAAFQaCQODekUVeKKZrEnEyp4H2R0RHFz0KWpmj7i8g"
+        crossorigin="anonymous" />
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <div class="container nav__inner">
+    <a href="index.html" class="nav__logo">
+      <img src="img/lions-logo.png" alt="Lions Club" class="nav__logo-img" onerror="this.style.display='none'" />
+      <div class="nav__logo-text">Lions Club<span>Antananarivo MIRANANDRO</span></div>
+    </a>
+    <ul class="nav__menu">
+      <li><a href="index.html"   class="nav__link" data-i18n="nav.home"></a></li>
+      <li><a href="about.html"   class="nav__link" data-i18n="nav.about"></a></li>
+      <li><a href="actions.html" class="nav__link" data-i18n="nav.actions"></a></li>
+      <li><a href="news.html"    class="nav__link" data-i18n="nav.news"></a></li>
+      <li><a href="join.html"    class="nav__link" data-i18n="nav.join"></a></li>
+      <li><a href="contact.html" class="nav__link" data-i18n="nav.contact"></a></li>
+    </ul>
+    <div class="nav__actions">
+      <div class="lang-toggle">
+        <button class="lang-btn active" data-lang="fr">FR</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+      </div>
+      <a href="join.html" class="btn btn--primary" data-i18n="nav.join_btn"></a>
+    </div>
+    <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="container">
+    <span class="tag" style="color:var(--gold-light)" data-i18n="about.tag"></span>
+    <h1 data-i18n="page.about.h1"></h1>
+    <p data-i18n="page.about.sub"></p>
+  </div>
+</section>
+
+<!-- MISSION -->
+<section class="section">
+  <div class="container">
+    <div class="about-preview">
+      <div class="about-preview__img-wrap reveal-left">
+        <img src="img/mission.jpg" alt="Notre mission"
+             class="about-preview__img"
+             onerror="this.src='https://images.unsplash.com/photo-1531206715517-5c0ba140b2b8?w=600&q=80'" />
+      </div>
+      <div class="about-preview__content reveal-right">
+        <span class="tag" data-i18n="page.about.mission.tag"></span>
+        <h2 data-i18n="page.about.mission.title"></h2>
+        <div class="divider divider--left"></div>
+        <p style="margin-top:1.5rem" data-i18n="page.about.mission.p1"></p>
+        <p data-i18n="page.about.mission.p2"></p>
+        <div style="display:flex;gap:2rem;margin-top:1.5rem;flex-wrap:wrap">
+          <div style="text-align:center">
+            <div style="font-family:var(--font-heading);font-size:2rem;font-weight:800;color:var(--gold)">1,4M+</div>
+            <div style="font-size:0.82rem;color:var(--gray-600);text-transform:uppercase;letter-spacing:0.08em">Membres Lions<br>dans le monde</div>
+          </div>
+          <div style="text-align:center">
+            <div style="font-family:var(--font-heading);font-size:2rem;font-weight:800;color:var(--gold)">200+</div>
+            <div style="font-size:0.82rem;color:var(--gray-600);text-transform:uppercase;letter-spacing:0.08em">Pays<br>représentés</div>
+          </div>
+          <div style="text-align:center">
+            <div style="font-family:var(--font-heading);font-size:2rem;font-weight:800;color:var(--gold)">1917</div>
+            <div style="font-size:0.82rem;color:var(--gray-600);text-transform:uppercase;letter-spacing:0.08em">Fondation<br>mondiale</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VALUES -->
+<section class="section section--light">
+  <div class="container">
+    <div class="section__header reveal">
+      <span class="tag" data-i18n="page.about.values.tag"></span>
+      <h2 data-i18n="page.about.values.title"></h2>
+      <div class="divider"></div>
+    </div>
+    <div class="benefits-grid">
+      <div class="benefit-card reveal delay-1">
+        <div class="benefit-card__icon"><i data-lucide="handshake"></i></div>
+        <h4 class="benefit-card__title" data-i18n="about.v1"></h4>
+        <p class="benefit-card__text">Nous croyons en la dignité de chaque être humain et agissons avec compassion envers tous.</p>
+      </div>
+      <div class="benefit-card reveal delay-2">
+        <div class="benefit-card__icon"><i data-lucide="heart"></i></div>
+        <h4 class="benefit-card__title" data-i18n="about.v2"></h4>
+        <p class="benefit-card__text">Ensemble, nous sommes plus forts. La solidarité entre membres est le moteur de notre action.</p>
+      </div>
+      <div class="benefit-card reveal delay-3">
+        <div class="benefit-card__icon"><i data-lucide="star"></i></div>
+        <h4 class="benefit-card__title" data-i18n="about.v3"></h4>
+        <p class="benefit-card__text">Nous développons des leaders capables d'inspirer et de mobiliser leur communauté.</p>
+      </div>
+      <div class="benefit-card reveal delay-4">
+        <div class="benefit-card__icon"><i data-lucide="scale"></i></div>
+        <h4 class="benefit-card__title" data-i18n="about.v4"></h4>
+        <p class="benefit-card__text">L'honnêteté et l'éthique guident chacune de nos décisions et actions.</p>
+      </div>
+      <div class="benefit-card reveal delay-5">
+        <div class="benefit-card__icon"><i data-lucide="hand-helping"></i></div>
+        <h4 class="benefit-card__title" data-i18n="about.v5"></h4>
+        <p class="benefit-card__text">Servir est notre vocation. Chaque action, aussi petite soit-elle, fait une différence.</p>
+      </div>
+      <div class="benefit-card reveal delay-6">
+        <div class="benefit-card__icon"><i data-lucide="trophy"></i></div>
+        <h4 class="benefit-card__title" data-i18n="about.v6"></h4>
+        <p class="benefit-card__text">Nous visons l'excellence dans tout ce que nous faisons, pour un impact maximal.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HISTORY TIMELINE -->
+<section class="section">
+  <div class="container">
+    <div class="section__header reveal">
+      <span class="tag" data-i18n="page.about.history.tag"></span>
+      <h2 data-i18n="page.about.history.title"></h2>
+      <div class="divider"></div>
+    </div>
+    <div style="max-width:700px;margin:0 auto">
+      <div class="timeline">
+        <div class="timeline__item reveal">
+          <div class="timeline__dot"></div>
+          <div class="timeline__year">1978</div>
+          <h4 class="timeline__title">Fondation du club</h4>
+          <p class="timeline__text">Le Lions Club Antananarivo MIRANANDRO est fondé par un groupe de leaders engagés, affilié au District 410 de Madagascar.</p>
+        </div>
+        <div class="timeline__item reveal">
+          <div class="timeline__dot"></div>
+          <div class="timeline__year">1985</div>
+          <h4 class="timeline__title">Premiers programmes de soins oculaires</h4>
+          <p class="timeline__text">Lancement des journées de dépistage visuel, une initiative qui deviendra l'une de nos actions phares.</p>
+        </div>
+        <div class="timeline__item reveal">
+          <div class="timeline__dot"></div>
+          <div class="timeline__year">1995</div>
+          <h4 class="timeline__title">Programme de bourses scolaires</h4>
+          <p class="timeline__text">Création du fonds de bourses pour soutenir les élèves méritants issus de familles défavorisées.</p>
+        </div>
+        <div class="timeline__item reveal">
+          <div class="timeline__dot"></div>
+          <div class="timeline__year">2005</div>
+          <h4 class="timeline__title">Expansion des actions environnementales</h4>
+          <p class="timeline__text">Lancement du programme de reboisement avec la plantation de plus de 10 000 arbres dans la région d'Antananarivo.</p>
+        </div>
+        <div class="timeline__item reveal">
+          <div class="timeline__dot"></div>
+          <div class="timeline__year">2015</div>
+          <h4 class="timeline__title">Prix d'excellence du District 410</h4>
+          <p class="timeline__text">Notre club est récompensé pour son impact exceptionnel par le District 410 Madagascar lors de la convention annuelle.</p>
+        </div>
+        <div class="timeline__item reveal">
+          <div class="timeline__dot"></div>
+          <div class="timeline__year">2024</div>
+          <h4 class="timeline__title">45 ans de service ininterrompu</h4>
+          <p class="timeline__text">Célébration de 45 années d'engagement humanitaire avec plus de 500 projets réalisés et 45 000 bénéficiaires.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="section section--light">
+  <div class="container">
+    <div class="section__header reveal">
+      <span class="tag" data-i18n="page.about.team.tag"></span>
+      <h2 data-i18n="page.about.team.title"></h2>
+      <div class="divider"></div>
+      <p data-i18n="page.about.team.sub"></p>
+    </div>
+    <div id="cms-team-grid" class="team-grid"></div>
+    </div>
+  </div>
+</section>
+<!-- CTA -->
+<section class="cta">
+  <div class="container cta__content reveal">
+    <h2 data-i18n="cta.title"></h2>
+    <p data-i18n="cta.sub"></p>
+    <div class="cta__actions">
+      <a href="join.html"    class="btn btn--primary" data-i18n="cta.btn1"></a>
+      <a href="contact.html" class="btn btn--outline" data-i18n="cta.btn2"></a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div>
+        <div class="footer__logo">
+          <img src="img/lions-logo.png" alt="Lions" class="footer__logo-img" onerror="this.style.display='none'" />
+          <div class="footer__logo-text">Lions Club<span>Antananarivo MIRANANDRO</span></div>
+        </div>
+        <p class="footer__desc" data-i18n="footer.desc"></p>
+        <div class="footer__social">
+          <a href="#" class="social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="social-link" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      <div>
+        <div class="footer__title" data-i18n="footer.nav"></div>
+        <ul class="footer__links">
+          <li><a href="index.html"   class="footer__link" data-i18n="nav.home"></a></li>
+          <li><a href="about.html"   class="footer__link" data-i18n="nav.about"></a></li>
+          <li><a href="actions.html" class="footer__link" data-i18n="nav.actions"></a></li>
+          <li><a href="news.html"    class="footer__link" data-i18n="nav.news"></a></li>
+          <li><a href="join.html"    class="footer__link" data-i18n="nav.join"></a></li>
+          <li><a href="contact.html" class="footer__link" data-i18n="nav.contact"></a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer__title" data-i18n="footer.follow"></div>
+        <ul class="footer__links">
+          <li><a href="#" class="footer__link">Facebook</a></li>
+          <li><a href="#" class="footer__link">Instagram</a></li>
+          <li><a href="#" class="footer__link">LinkedIn</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer__title" data-i18n="footer.contact"></div>
+        <div class="footer__contact-item"><span class="footer__contact-icon"><i data-lucide="map-pin"></i></span><span data-i18n="footer.address"></span></div>
+        <div class="footer__contact-item"><span class="footer__contact-icon"><i data-lucide="mail"></i></span><span>contact@lionsclub-miranandro.mg</span></div>
+        <div class="footer__contact-item"><span class="footer__contact-icon"><i data-lucide="phone"></i></span><span>+261 20 XX XXX XX</span></div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© <span id="year"></span> Lions Club Antananarivo MIRANANDRO. <span data-i18n="footer.rights"></span></span>
+      <span class="footer__motto" data-i18n="footer.motto"></span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/content.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/main.js"></script>
+<script src="https://unpkg.com/lucide@0.441.0/dist/umd/lucide.min.js"
+        integrity="sha384-+BmuXGyhRt0m3keXGimGlGjRHSt5U+wqLV71/sdbtxPN7ep6z3rHVT6Wp7q3K240"
+        crossorigin="anonymous"><\/script>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  lucide.createIcons();
+</script>
+</body>
+</html>

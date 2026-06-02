@@ -1,0 +1,189 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: img/uploads
+public_folder: /img/uploads
+
+locale: fr
+
+# ============================================================
+# COLLECTIONS
+# ============================================================
+
+collections:
+
+  # ---- ACTUALITÉS ----
+  - name: news
+    label: "📰 Actualités"
+    label_singular: "Actualité"
+    folder: content/news
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{fields.slug}}"
+    extension: json
+    format: json
+    summary: "{{titre_fr}} — {{date_fr}}"
+    fields:
+      - label: "Identifiant (slug)"
+        name: slug
+        widget: string
+        hint: "Exemple: gala-2025 (sans espaces ni accents)"
+      - label: "Date (FR)"
+        name: date_fr
+        widget: string
+        hint: "Ex : 15 Mars 2025"
+      - label: "Date (EN)"
+        name: date_en
+        widget: string
+        hint: "Ex : March 15, 2025"
+      - label: "Titre (Français)"
+        name: titre_fr
+        widget: string
+      - label: "Titre (Anglais)"
+        name: titre_en
+        widget: string
+      - label: "Résumé (Français)"
+        name: resume_fr
+        widget: text
+      - label: "Résumé (Anglais)"
+        name: resume_en
+        widget: text
+      - label: "Article à la une ?"
+        name: featured
+        widget: boolean
+        default: false
+        hint: "Affiche cet article en grande taille en haut de la page actualités"
+      - label: "Icône Lucide"
+        name: icon
+        widget: select
+        default: calendar-check
+        options:
+          - { label: "Calendrier ✓", value: calendar-check }
+          - { label: "Santé / Cœur", value: heart-pulse }
+          - { label: "Bibliothèque", value: library }
+          - { label: "Arbre", value: tree-pine }
+          - { label: "Œil / Vision", value: eye }
+          - { label: "Diplôme", value: graduation-cap }
+          - { label: "Poignée de main", value: handshake }
+          - { label: "Groupe", value: users }
+          - { label: "Étoile", value: star }
+          - { label: "Recyclage", value: recycle }
+      - label: "Couleur fond de l'icône"
+        name: bg_color
+        widget: color
+        default: "#F0F4FF"
+      - label: "Couleur de l'icône"
+        name: icon_color
+        widget: color
+        default: "#003087"
+
+  # ---- MEMBRES DE L'ÉQUIPE ----
+  - name: team
+    label: "👥 Bureau exécutif"
+    label_singular: "Membre"
+    folder: content/team
+    create: true
+    slug: "{{fields.ordre}}-{{fields.nom}}"
+    extension: json
+    format: json
+    summary: "{{role_fr}} — {{nom}}"
+    fields:
+      - label: "Ordre d'affichage"
+        name: ordre
+        widget: number
+        default: 1
+      - label: "Nom complet"
+        name: nom
+        widget: string
+      - label: "Rôle (Français)"
+        name: role_fr
+        widget: string
+        hint: "Ex : Président, Secrétaire Général"
+      - label: "Rôle (Anglais)"
+        name: role_en
+        widget: string
+        hint: "Ex : President, Secretary General"
+      - label: "Photo"
+        name: photo
+        widget: image
+        required: false
+        hint: "Laissez vide pour utiliser l'icône par défaut"
+
+  # ---- PARAMÈTRES DU SITE ----
+  - name: settings
+    label: "⚙️ Paramètres"
+    files:
+
+      - name: contact
+        label: "Coordonnées & réseaux sociaux"
+        file: content/settings.json
+        fields:
+          - label: "Email"
+            name: email
+            widget: string
+          - label: "Téléphone"
+            name: phone
+            widget: string
+          - label: "Adresse"
+            name: address
+            widget: string
+          - label: "Horaire des réunions (FR)"
+            name: meeting_fr
+            widget: text
+          - label: "Horaire des réunions (EN)"
+            name: meeting_en
+            widget: text
+          - label: "URL Facebook"
+            name: facebook
+            widget: string
+            required: false
+          - label: "URL Instagram"
+            name: instagram
+            widget: string
+            required: false
+          - label: "URL LinkedIn"
+            name: linkedin
+            widget: string
+            required: false
+          - label: "URL YouTube"
+            name: youtube
+            widget: string
+            required: false
+
+      - name: actions
+        label: "Nos actions"
+        file: content/actions.json
+        fields:
+          - label: Actions
+            name: actions
+            widget: list
+            summary: "{{titre_fr}}"
+            fields:
+              - { label: "Titre (FR)", name: titre_fr, widget: string }
+              - { label: "Titre (EN)", name: titre_en, widget: string }
+              - { label: "Description (FR)", name: desc_fr, widget: text }
+              - { label: "Description (EN)", name: desc_en, widget: text }
+              - label: "Catégorie"
+                name: category
+                widget: select
+                options:
+                  - { label: "Santé", value: sante }
+                  - { label: "Éducation", value: education }
+                  - { label: "Environnement", value: environnement }
+                  - { label: "Social", value: social }
+              - label: "Icône"
+                name: icon
+                widget: select
+                options:
+                  - { label: "Œil", value: eye }
+                  - { label: "Livre", value: book-open }
+                  - { label: "Arbre", value: tree-pine }
+                  - { label: "Santé", value: heart-pulse }
+                  - { label: "Stéthoscope", value: stethoscope }
+                  - { label: "Recyclage", value: recycle }
+                  - { label: "Nourriture", value: utensils }
+                  - { label: "Maison", value: home }
+                  - { label: "Diplôme", value: graduation-cap }
+                  - { label: "Groupe", value: users }
+              - { label: "Couleur fond", name: bg_color, widget: color }
+              - { label: "Couleur icône", name: icon_color, widget: color }

@@ -1,0 +1,349 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lions Club Antananarivo MIRANANDRO</title>
+  <meta name="description" content="Lions Club Antananarivo MIRANANDRO — Club humanitaire de service à Madagascar depuis 1978. We Serve." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Open+Sans:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha384-t1nt8BQoYMLFN5p42tRAtuAAFQaCQODekUVeKKZrEnEyp4H2R0RHFz0KWpmj7i8g"
+        crossorigin="anonymous" />
+</head>
+<body>
+
+<!-- ============================================================
+     NAVIGATION
+     ============================================================ -->
+<nav class="nav" id="nav">
+  <div class="container nav__inner">
+    <a href="index.html" class="nav__logo">
+      <img src="img/lions-logo.png" alt="Lions Club" class="nav__logo-img"
+           onerror="this.style.display='none'" />
+      <div class="nav__logo-text">
+        Lions Club
+        <span>Antananarivo MIRANANDRO</span>
+      </div>
+    </a>
+
+    <ul class="nav__menu">
+      <li><a href="index.html"   class="nav__link" data-i18n="nav.home"></a></li>
+      <li><a href="about.html"   class="nav__link" data-i18n="nav.about"></a></li>
+      <li><a href="actions.html" class="nav__link" data-i18n="nav.actions"></a></li>
+      <li><a href="news.html"    class="nav__link" data-i18n="nav.news"></a></li>
+      <li><a href="join.html"    class="nav__link" data-i18n="nav.join"></a></li>
+      <li><a href="contact.html" class="nav__link" data-i18n="nav.contact"></a></li>
+    </ul>
+
+    <div class="nav__actions">
+      <div class="lang-toggle">
+        <button class="lang-btn active" data-lang="fr">FR</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+      </div>
+      <a href="join.html" class="btn btn--primary" data-i18n="nav.join_btn"></a>
+    </div>
+
+    <button class="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ============================================================
+     HERO
+     ============================================================ -->
+<section class="hero">
+  <div class="hero__particles"></div>
+  <div class="hero__bg">
+    <img src="img/hero-bg.jpg" alt="" class="hero__bg-img" />
+  </div>
+
+  <div class="container">
+    <div class="hero__content">
+      <div class="hero__badge" data-i18n="hero.badge"></div>
+
+      <h1 class="hero__title">
+        <span data-i18n="hero.title"></span>
+        <span class="hero__title-highlight" data-i18n="hero.highlight"></span>
+      </h1>
+
+      <p class="hero__subtitle" data-i18n="hero.subtitle"></p>
+
+      <div class="hero__actions">
+        <a href="actions.html" class="btn btn--primary" data-i18n="hero.cta1"></a>
+        <a href="join.html"    class="btn btn--outline" data-i18n="hero.cta2"></a>
+      </div>
+
+      <div class="hero__stats">
+        <div class="hero__stat">
+          <span class="hero__stat-value" data-i18n="hero.stat1_val"></span>
+          <span class="hero__stat-label" data-i18n="hero.stat1_lab"></span>
+        </div>
+        <div class="hero__stat">
+          <span class="hero__stat-value" data-i18n="hero.stat2_val"></span>
+          <span class="hero__stat-label" data-i18n="hero.stat2_lab"></span>
+        </div>
+        <div class="hero__stat">
+          <span class="hero__stat-value" data-i18n="hero.stat3_val"></span>
+          <span class="hero__stat-label" data-i18n="hero.stat3_lab"></span>
+        </div>
+        <div class="hero__stat">
+          <span class="hero__stat-value" data-i18n="hero.stat4_val"></span>
+          <span class="hero__stat-label" data-i18n="hero.stat4_lab"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero__scroll">
+    <div class="scroll-line"></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- ============================================================
+     MISSION STRIP
+     ============================================================ -->
+<div class="mission-strip">
+  <div class="container mission-strip__inner">
+    <span class="mission-strip__text" data-i18n="strip.text"></span>
+    <span class="mission-strip__motto" data-i18n="strip.motto"></span>
+  </div>
+</div>
+
+<!-- ============================================================
+     ABOUT PREVIEW
+     ============================================================ -->
+<section class="section">
+  <div class="container">
+    <div class="about-preview">
+      <div class="about-preview__img-wrap reveal-left">
+        <img src="img/about-club.jpg" alt="Lions Club Antananarivo MIRANANDRO"
+             class="about-preview__img"
+             onerror="this.src='https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?w=600&q=80'" />
+        <div class="about-preview__badge">
+          <span class="about-preview__badge-year">45+</span>
+          <span class="about-preview__badge-text" data-i18n="about.badge"></span>
+        </div>
+      </div>
+
+      <div class="about-preview__content reveal-right">
+        <span class="tag" data-i18n="about.tag"></span>
+        <h2 data-i18n="about.title"></h2>
+        <div class="divider divider--left"></div>
+        <p style="margin-top:1.5rem" data-i18n="about.text1"></p>
+        <p data-i18n="about.text2"></p>
+
+        <div class="values-list">
+          <div class="value-item"><div class="value-icon"><i data-lucide="handshake"></i></div><span data-i18n="about.v1"></span></div>
+          <div class="value-item"><div class="value-icon"><i data-lucide="heart"></i></div><span data-i18n="about.v2"></span></div>
+          <div class="value-item"><div class="value-icon"><i data-lucide="star"></i></div><span data-i18n="about.v3"></span></div>
+          <div class="value-item"><div class="value-icon"><i data-lucide="scale"></i></div><span data-i18n="about.v4"></span></div>
+          <div class="value-item"><div class="value-icon"><i data-lucide="hand-helping"></i></div><span data-i18n="about.v5"></span></div>
+          <div class="value-item"><div class="value-icon"><i data-lucide="trophy"></i></div><span data-i18n="about.v6"></span></div>
+        </div>
+
+        <a href="about.html" class="btn btn--navy" data-i18n="about.link"></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     ACTIONS PREVIEW
+     ============================================================ -->
+<section class="section section--light">
+  <div class="container">
+    <div class="section__header reveal">
+      <span class="tag" data-i18n="actions.tag"></span>
+      <h2 data-i18n="actions.title"></h2>
+      <div class="divider"></div>
+      <p data-i18n="actions.sub"></p>
+    </div>
+
+    <div class="actions-grid">
+      <div class="action-card reveal delay-1">
+        <div class="action-card__placeholder" style="background:#EBF5FB"><i data-lucide="eye" style="stroke:#1A6FA0"></i></div>
+        <div class="action-card__body">
+          <span class="action-card__category" style="background:#EBF5FB;color:#1A6FA0" data-i18n="actions.cat1"></span>
+          <h3 class="action-card__title" data-i18n="actions.a1_title"></h3>
+          <p class="action-card__desc" data-i18n="actions.a1_desc"></p>
+        </div>
+      </div>
+
+      <div class="action-card reveal delay-2">
+        <div class="action-card__placeholder" style="background:#FEF9E7"><i data-lucide="book-open" style="stroke:#B7860B"></i></div>
+        <div class="action-card__body">
+          <span class="action-card__category" style="background:#FEF9E7;color:#B7860B" data-i18n="actions.cat2"></span>
+          <h3 class="action-card__title" data-i18n="actions.a2_title"></h3>
+          <p class="action-card__desc" data-i18n="actions.a2_desc"></p>
+        </div>
+      </div>
+
+      <div class="action-card reveal delay-3">
+        <div class="action-card__placeholder" style="background:#E9F7EF"><i data-lucide="tree-pine" style="stroke:#1E8449"></i></div>
+        <div class="action-card__body">
+          <span class="action-card__category" style="background:#E9F7EF;color:#1E8449" data-i18n="actions.cat3"></span>
+          <h3 class="action-card__title" data-i18n="actions.a3_title"></h3>
+          <p class="action-card__desc" data-i18n="actions.a3_desc"></p>
+        </div>
+      </div>
+    </div>
+
+    <div style="text-align:center;margin-top:2.5rem">
+      <a href="actions.html" class="btn btn--navy reveal" data-i18n="actions.link"></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     IMPACT COUNTERS
+     ============================================================ -->
+<section class="section section--dark">
+  <div class="container">
+    <div class="section__header reveal">
+      <span class="tag" style="color:var(--gold-light)" data-i18n="impact.tag"></span>
+      <h2 style="color:var(--white)" data-i18n="impact.title"></h2>
+      <div class="divider"></div>
+      <p style="color:rgba(255,255,255,0.7)" data-i18n="impact.sub"></p>
+    </div>
+
+    <div class="impact-grid">
+      <div class="impact-item reveal delay-1">
+        <div class="impact-number" data-count="500+">500+</div>
+        <div class="impact-label" data-i18n="impact.l1"></div>
+      </div>
+      <div class="impact-item reveal delay-2">
+        <div class="impact-number" data-count="45000+">45 000+</div>
+        <div class="impact-label" data-i18n="impact.l2"></div>
+      </div>
+      <div class="impact-item reveal delay-3">
+        <div class="impact-number" data-count="120+">120+</div>
+        <div class="impact-label" data-i18n="impact.l3"></div>
+      </div>
+      <div class="impact-item reveal delay-4">
+        <div class="impact-number" data-count="45">45</div>
+        <div class="impact-label" data-i18n="impact.l4"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     NEWS PREVIEW
+     ============================================================ -->
+<section class="section">
+  <div class="container">
+    <div class="section__header reveal">
+      <span class="tag" data-i18n="news.tag"></span>
+      <h2 data-i18n="news.title"></h2>
+      <div class="divider"></div>
+      <p data-i18n="news.sub"></p>
+    </div>
+
+    <div id="cms-news-grid" class="news-grid"></div>
+    <div style="text-align:center;margin-top:2.5rem">
+      <a href="news.html" class="btn btn--navy reveal" data-i18n="news.all"></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CTA
+     ============================================================ -->
+<section class="cta">
+  <div class="container cta__content reveal">
+    <h2 data-i18n="cta.title"></h2>
+    <p data-i18n="cta.sub"></p>
+    <div class="cta__actions">
+      <a href="join.html"    class="btn btn--primary" data-i18n="cta.btn1"></a>
+      <a href="contact.html" class="btn btn--outline" data-i18n="cta.btn2"></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div>
+        <div class="footer__logo">
+          <img src="img/lions-logo.png" alt="Lions" class="footer__logo-img"
+               onerror="this.style.display='none'" />
+          <div class="footer__logo-text">
+            Lions Club
+            <span>Antananarivo MIRANANDRO</span>
+          </div>
+        </div>
+        <p class="footer__desc" data-i18n="footer.desc"></p>
+        <div class="footer__social">
+          <a href="#" class="social-link" aria-label="Facebook" data-cms-social="facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="social-link" aria-label="Instagram" data-cms-social="instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="social-link" aria-label="LinkedIn" data-cms-social="linkedin"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" class="social-link" aria-label="YouTube" data-cms-social="youtube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <div>
+        <div class="footer__title" data-i18n="footer.nav"></div>
+        <ul class="footer__links">
+          <li><a href="index.html"   class="footer__link" data-i18n="nav.home"></a></li>
+          <li><a href="about.html"   class="footer__link" data-i18n="nav.about"></a></li>
+          <li><a href="actions.html" class="footer__link" data-i18n="nav.actions"></a></li>
+          <li><a href="news.html"    class="footer__link" data-i18n="nav.news"></a></li>
+          <li><a href="join.html"    class="footer__link" data-i18n="nav.join"></a></li>
+          <li><a href="contact.html" class="footer__link" data-i18n="nav.contact"></a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="footer__title" data-i18n="footer.follow"></div>
+        <ul class="footer__links">
+          <li><a href="#" class="footer__link">Facebook</a></li>
+          <li><a href="#" class="footer__link">Instagram</a></li>
+          <li><a href="#" class="footer__link">LinkedIn</a></li>
+          <li><a href="#" class="footer__link">YouTube</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="footer__title" data-i18n="footer.contact"></div>
+        <div class="footer__contact-item">
+          <span class="footer__contact-icon"><i data-lucide="map-pin"></i></span>
+          <span data-cms="address" data-i18n="footer.address"></span>
+        </div>
+        <div class="footer__contact-item">
+          <span class="footer__contact-icon"><i data-lucide="mail"></i></span>
+          <span data-cms="email">contact@lionsclub-miranandro.mg</span>
+        </div>
+        <div class="footer__contact-item">
+          <span class="footer__contact-icon"><i data-lucide="phone"></i></span>
+          <span data-cms="phone">+261 20 XX XXX XX</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <span>© <span id="year"></span> Lions Club Antananarivo MIRANANDRO. <span data-i18n="footer.rights"></span></span>
+      <span class="footer__motto" data-i18n="footer.motto"></span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/content.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/main.js"></script>
+<script src="https://unpkg.com/lucide@0.441.0/dist/umd/lucide.min.js"
+        integrity="sha384-+BmuXGyhRt0m3keXGimGlGjRHSt5U+wqLV71/sdbtxPN7ep6z3rHVT6Wp7q3K240"
+        crossorigin="anonymous"></script>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  lucide.createIcons();
+</script>
+</body>
+</html>

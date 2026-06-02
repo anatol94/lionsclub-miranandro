@@ -1,0 +1,104 @@
+{
+  "actions": [
+    {
+      "titre_fr": "Soins oculaires gratuits",
+      "titre_en": "Free Eye Care",
+      "desc_fr": "Dépistage visuel et distribution de lunettes gratuites lors de journées dédiées dans les quartiers défavorisés d'Antananarivo.",
+      "desc_en": "Visual screening and distribution of free glasses during dedicated days in underprivileged neighborhoods of Antananarivo.",
+      "category": "sante",
+      "icon": "eye",
+      "bg_color": "#EBF5FB",
+      "icon_color": "#1A6FA0"
+    },
+    {
+      "titre_fr": "Campagnes de vaccination",
+      "titre_en": "Vaccination Campaigns",
+      "desc_fr": "Organisation de campagnes de vaccination en partenariat avec le Ministère de la Santé dans les zones périphériques.",
+      "desc_en": "Organizing vaccination campaigns in partnership with the Ministry of Health in peripheral areas.",
+      "category": "sante",
+      "icon": "heart-pulse",
+      "bg_color": "#FDEDEC",
+      "icon_color": "#C0392B"
+    },
+    {
+      "titre_fr": "Consultations médicales",
+      "titre_en": "Medical Consultations",
+      "desc_fr": "Journées de consultations gratuites avec des médecins bénévoles pour les populations sans accès aux soins.",
+      "desc_en": "Free consultation days with volunteer doctors for populations without access to healthcare.",
+      "category": "sante",
+      "icon": "stethoscope",
+      "bg_color": "#F9EBEA",
+      "icon_color": "#C0392B"
+    },
+    {
+      "titre_fr": "Bourses scolaires",
+      "titre_en": "Scholarships",
+      "desc_fr": "Attribution de bourses annuelles aux élèves méritants issus de familles à faibles revenus pour financer leur scolarité.",
+      "desc_en": "Annual scholarships for deserving students from low-income families to fund their education.",
+      "category": "education",
+      "icon": "book-open",
+      "bg_color": "#FEF9E7",
+      "icon_color": "#B7860B"
+    },
+    {
+      "titre_fr": "Bibliothèques scolaires",
+      "titre_en": "School Libraries",
+      "desc_fr": "Construction et dotation de bibliothèques dans les écoles primaires publiques des quartiers défavorisés.",
+      "desc_en": "Building and equipping libraries in public primary schools in underprivileged neighborhoods.",
+      "category": "education",
+      "icon": "graduation-cap",
+      "bg_color": "#FDF2E9",
+      "icon_color": "#B7860B"
+    },
+    {
+      "titre_fr": "Programme Leo Club",
+      "titre_en": "Leo Club Program",
+      "desc_fr": "Encadrement des jeunes leaders (15-30 ans) à travers le Lions Leo Club, branche jeunesse de notre organisation.",
+      "desc_en": "Mentoring young leaders (15-30 years) through the Lions Leo Club, the youth branch of our organization.",
+      "category": "education",
+      "icon": "users",
+      "bg_color": "#FEF5E7",
+      "icon_color": "#B7860B"
+    },
+    {
+      "titre_fr": "Reboisement",
+      "titre_en": "Reforestation",
+      "desc_fr": "Plantation de plus de 50 000 arbres dans les zones déboisées autour d'Antananarivo depuis 2005.",
+      "desc_en": "Planting over 50,000 trees in deforested areas around Antananarivo since 2005.",
+      "category": "environnement",
+      "icon": "tree-pine",
+      "bg_color": "#E9F7EF",
+      "icon_color": "#1E8449"
+    },
+    {
+      "titre_fr": "Sensibilisation environnementale",
+      "titre_en": "Environmental Awareness",
+      "desc_fr": "Campagnes de sensibilisation dans les écoles et communautés pour promouvoir les bonnes pratiques environnementales.",
+      "desc_en": "Awareness campaigns in schools and communities to promote good environmental practices.",
+      "category": "environnement",
+      "icon": "recycle",
+      "bg_color": "#EAFAF1",
+      "icon_color": "#1E8449"
+    },
+    {
+      "titre_fr": "Distribution alimentaire",
+      "titre_en": "Food Distribution",
+      "desc_fr": "Distribution de kits alimentaires aux familles vulnérables lors des périodes difficiles et des catastrophes naturelles.",
+      "desc_en": "Distribution of food kits to vulnerable families during difficult periods and natural disasters.",
+      "category": "social",
+      "icon": "utensils",
+      "bg_color": "#F5EEF8",
+      "icon_color": "#7D3C98"
+    },
+    {
+      "titre_fr": "Aide aux sinistrés",
+      "titre_en": "Disaster Relief",
+      "desc_fr": "Intervention rapide lors des cyclones et inondations pour apporter une aide d'urgence aux familles touchées.",
+      "desc_en": "Rapid response during cyclones and floods to provide emergency assistance to affected families.",
+      "category": "social",
+      "icon": "home",
+      "bg_color": "#F4ECF7",
+      "icon_color": "#7D3C98"
+    }
+  ]
+}
